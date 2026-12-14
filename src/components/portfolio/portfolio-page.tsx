@@ -32,15 +32,6 @@ export default function PortfolioPage() {
           <span className="workbench-brand__name">Dikih Arif Wibowo</span>
         </a>
 
-        <div className="workbench-topbar__context">
-          <span className="workbench-topbar__dot" />
-          <span>{experience[0].role.toUpperCase()}</span>
-          <span aria-hidden="true" className="workbench-topbar__separator">
-            /
-          </span>
-          <span>{experience[0].company.toUpperCase()}</span>
-        </div>
-
         <a className="workbench-topbar__location" href="#contact">
           <svg
             aria-hidden="true"
@@ -77,12 +68,6 @@ export default function PortfolioPage() {
             >
               <div className="hero-section__grid">
                 <div className="hero-section__copy">
-                  <p className="section-eyebrow">
-                    <span className="section-eyebrow__mark" />
-                    FORWARD DEPLOYED ENGINEERING{" "}
-                    <span aria-hidden="true">/</span>{" "}
-                    JAKARTA, INDONESIA
-                  </p>
                   <h1 id="hero-heading">
                     From real-world problems
                     <span>to shipped software.</span>
@@ -115,14 +100,6 @@ export default function PortfolioPage() {
                     </a>
                   </div>
 
-                  <div className="hero-section__metadata">
-                    <span>FOCUS</span>
-                    <p>
-                      Turning business and user needs into features ·
-                      Frontend &amp; backend
-                      development · Testing &amp; quality
-                    </p>
-                  </div>
                 </div>
 
                 <ProfileReadmePanel />

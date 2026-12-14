@@ -1,15 +1,7 @@
 "use client";
 
 import { Dialog } from "@base-ui/react/dialog";
-import {
-  Building2,
-  Expand,
-  MessagesSquare,
-  Smartphone,
-  TicketPercent,
-  type LucideIcon,
-  X,
-} from "lucide-react";
+import { Expand, X } from "lucide-react";
 import Image from "next/image";
 import type { CaseStudy } from "@/data/portfolio";
 
@@ -20,7 +12,6 @@ type CaseStudyCardProps = {
 const productVisuals: Record<
   string,
   {
-    primary: LucideIcon;
     image: {
       src: string;
       alt: string;
@@ -30,7 +21,6 @@ const productVisuals: Record<
   }
 > = {
   "account-recovery": {
-    primary: Smartphone,
     image: {
       src: "/images/account-recovery-change-number.png",
       alt: "DANA Change Number screen showing the registered phone number and a change-number action",
@@ -39,7 +29,6 @@ const productVisuals: Record<
     },
   },
   "dana-deals-revamp": {
-    primary: TicketPercent,
     image: {
       src: "/images/dana-deals-vouchers-v2.png",
       alt: "Two mobile app screens showing DANA Deals voucher browsing and a voucher detail",
@@ -47,7 +36,6 @@ const productVisuals: Record<
     },
   },
   "merchant-money-transfers": {
-    primary: Building2,
     image: {
       src: "/images/merchant-disbursement-dashboard.png",
       alt: "DANA Enterprise disbursement dashboard showing top-up and transfer statuses",
@@ -55,7 +43,6 @@ const productVisuals: Record<
     },
   },
   "dana-feeds-ssr": {
-    primary: MessagesSquare,
     image: {
       src: "/images/dana-feeds-phones.png",
       alt: "Two phones showing the DANA Feeds experience",
@@ -65,7 +52,7 @@ const productVisuals: Record<
 };
 
 export function CaseStudyCard({ study }: CaseStudyCardProps) {
-  const { primary: PrimaryIcon, image } = productVisuals[study.id];
+  const { image } = productVisuals[study.id];
 
   return (
     <article
@@ -79,11 +66,6 @@ export function CaseStudyCard({ study }: CaseStudyCardProps) {
           </span>
           <span aria-hidden="true" className="case-study-card__number">
             {study.number}
-          </span>
-        </div>
-        <div aria-hidden="true" className="case-study-card__visual">
-          <span className="case-study-card__visual-icon">
-            <PrimaryIcon size={22} strokeWidth={1.8} />
           </span>
         </div>
       </header>
@@ -163,6 +145,7 @@ export function CaseStudyCard({ study }: CaseStudyCardProps) {
           </Dialog.Root>
           <figcaption>{image.caption}</figcaption>
         </figure>
+
       </div>
     </article>
   );
