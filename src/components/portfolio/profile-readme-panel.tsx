@@ -13,7 +13,6 @@ export function ProfileReadmePanel() {
           </span>
           <span>README.md</span>
         </div>
-        <span className="readme-panel__meta">OVERVIEW / 01</span>
       </div>
 
       <div className="readme-panel__body">
@@ -46,9 +45,6 @@ export function ProfileReadmePanel() {
         </dl>
       </div>
 
-      <div className="readme-panel__footer">
-        <span className="readme-panel__footer-path">dikih / overview</span>
-      </div>
     </section>
   );
 }
